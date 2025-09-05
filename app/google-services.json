@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "565151698590",
+    "project_id": "authentication-91e0c",
+    "storage_bucket": "authentication-91e0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565151698590:android:d4fe071fc29df38df1758f",
+        "android_client_info": {
+          "package_name": "com.fake.authentication_ssobiometrics"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "565151698590-a0bus6hul2nak330s5hio5v0qut77d0n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANgmviyWOix8rQjSdgX15LDsTmGgtMMiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "565151698590-a0bus6hul2nak330s5hio5v0qut77d0n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
